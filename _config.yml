@@ -1,8 +1,9 @@
 title: Nahuel Yazbek
 url: https://nyazbek.github.io
-description: Nahuel Yazbek, PhD student in theoretical physics at Universidad Nacional de La Plata. Essays and notes.
-author: Nahuel Yazbek
-email: nahuelayazbek@gmail.com
+description: Nahuel Agustín Yazbek — PhD student in theoretical physics at IMAS (CONICET–UBA) and Universidad Nacional de La Plata. String theory, supergravity, F-theory, and duality symmetries.
+author: Nahuel Agustín Yazbek
+email: nyazbek@dm.uba.ar
+orcid: 0009-0003-3488-9979
 twitter_username: nahbek
 ga_id: G-9D0H2T76M6
 
@@ -12,13 +13,14 @@ markdown: kramdown
 kramdown:
   input: GFM
   auto_ids: true
+  math_engine: mathjax
 
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
-  - minify_css.sh
   - suffix_stats.sh
+  - .DS_Store
 
 defaults:
   - scope:

@@ -1,40 +1,42 @@
 # nyazbek.github.io
 
-Personal site, built with Jekyll and hosted on GitHub Pages. The structure is deliberately flat, in the spirit of [gwern.net](https://gwern.net): a homepage that indexes every essay, and each essay at its own top-level URL.
+Academic homepage for Nahuel Agustín Yazbek, built with Jekyll and hosted on GitHub Pages.
 
 ## Layout
 
 ```
-_posts/            all writing, one file per essay: YYYY-MM-DD-slug.md → /slug
-_layouts/          default.html (site chrome), post.html (essay page)
-index.html         the index: intro + list of essays grouped by `section`
-about/index.md     about page
+index.html         homepage: bio, publications, current research, talks, and notes index
+about/index.md     background, education, tools, contact, and side projects
+cv.pdf             curriculum vitae
+_layouts/          default.html (site chrome), post.html (note/essay layout)
+_posts/            published notes and essays: YYYY-MM-DD-slug.md → /slug
+_drafts/           unpublished working drafts
 games/             static browser games (not templated by Jekyll)
-css/               main.css (site), post.css (essay-only styles)
+css/               main.css (site), post.css (post-only styles)
+favicon.svg        monogram favicon
 feed.xml           Atom feed
 ```
 
-## Writing a post
+## Writing a note or essay
 
-Create `_posts/YYYY-MM-DD-slug.md` with front matter:
+Create `_posts/YYYY-MM-DD-slug.md` (or `_drafts/slug.md` while drafting) with front matter:
 
 ```yaml
 ---
 title: "Title"
 description: "One-line summary (index + meta description)"
-date: 2024-01-01
-modified: 2024-03-10    # optional
+date: 2026-01-01
+modified: 2026-03-10    # optional
 status: draft           # optional: notes · draft · in progress · finished
 confidence: likely      # optional
 importance: 5           # optional, 0–10
-section: Essays         # optional; groups the post on the homepage
-tags: [a, b]            # optional
+section: Notes          # optional; groups the post on the homepage
+tags: [supergravity]    # optional
 abstract: "Optional longer abstract shown in a box above the text."
+uses_mathjax: true      # optional; enables MathJax v3 ($...$ and $$...$$)
 toc: false              # optional; disables the auto-generated Contents box
 ---
 ```
-
-`_posts/2022-01-01-example-essay.md` is a complete example — delete it when you have real content.
 
 ## Running locally
 
