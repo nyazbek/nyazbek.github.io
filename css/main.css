@@ -110,6 +110,12 @@ h3 {
   color: var(--text);
   text-decoration: none;
 }
+.site-logo {
+  width: 1.3em;
+  height: 1.3em;
+  margin-right: 0.45em;
+  vertical-align: -0.25em;
+}
 .site-title:hover {
   color: var(--gold);
   text-decoration: none;
